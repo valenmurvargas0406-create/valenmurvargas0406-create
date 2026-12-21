@@ -21,11 +21,6 @@ Cuento con **más de 3 años y medio de experiencia** transformando datos operat
    * *Objetivo:* Modelo en estrella con medidas DAX de inteligencia de tiempo para monitorear mermas, quiebres de stock (OOS) y cumplimiento de conteos cíclicos.
  BI)](./proyecto-control-inventarios)**
    * *Objetivo:* Detección de discrepancias entre conteo físico y sistema ERP, análisis de exactitud de registro (ERI) y antigüedad de stock.
-2. **[Optimización de Abastecimiento y Clasificación ABC-XYZ (SQL + Excel Avanzado)](./proyecto-abc-xyz)**
-   * *Objetivo:* Segmentación dinámica de SKUs por rotación y variabilidad de demanda para definir políticas de stock de seguridad y punto de reorden.
-3. **[Dashboard Ejecutivo de Mermas y Eficiencia de Bodega (Power BI Avanzado)](./proyecto-mermas-powerbi)**
-   * *Objetivo:* Modelo en estrella con medidas DAX de inteligencia de tiempo para monitorear mermas, quiebres de stock (OOS) y cumplimiento de conteos cíclicos.
-
 ---
 
 ### 📫 Contacto
