@@ -13,12 +13,12 @@ Cuento con **más de 3 años y medio de experiencia** transformando datos operat
 
 ### 📊 Proyectos del Portafolio
 
-1. **[Optimización de Abastecimiento y Clasificación ABC-XYZ (Excel + Power Bi)]**
+1. **Optimización de Abastecimiento y Clasificación ABC-XYZ (Excel + Power Bi)**
    * *Objetivo:* Segmentación dinámica de SKUs por rotación y variabilidad de demanda para definir políticas de stock de seguridad y punto de reorden.
-2. **[Control Integral de Inventarios & Conciliación (SQL + Power BI)]**
+2. **Control Integral de Inventarios & Conciliación (SQL + Power BI)**
    * *Objetivo:* Detección de discrepancias entre conteo físico y sistema ERP, análisis de exactitud de registro (ERI) y antigüedad de stock.
 
-3. **[Dashboard Ejecutivo de Mermas y Eficiencia de Bodega (Power BI Avanzado)]**
+3. **Dashboard Ejecutivo de Mermas y Eficiencia de Bodega (Power BI Avanzado)**
    * *Objetivo:* Modelo en estrella con medidas DAX de inteligencia de tiempo para monitorear mermas, quiebres de stock (OOS) y cumplimiento de conteos cíclicos.
  BI)](./proyecto-control-inventarios)**
    * *Objetivo:* Detección de discrepancias entre conteo físico y sistema ERP, análisis de exactitud de registro (ERI) y antigüedad de stock.
