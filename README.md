@@ -26,5 +26,5 @@ Cuento con **más de 3 años y medio de experiencia** transformando datos operat
 
 ### 📫 Contacto
 * 💼 **LinkedIn:** www.linkedin.com/in/valenvargas
-* 📧 **Correo:** valenmurvargas0406qgmail.com
+* 📧 **Correo:** valenmurvargas0406@gmail.com
 * 📍 **Ubicación:** Bogotá, Colombia (Disponible para roles 100% remotos)
